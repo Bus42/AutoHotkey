@@ -1,0 +1,1 @@
+Posts to Da Lucky Ones #work-release channel at one hour + 1-15 minute delay
